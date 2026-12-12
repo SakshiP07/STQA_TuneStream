@@ -1,0 +1,12 @@
+{
+  "name": "tunestream-cypress",
+  "private": true,
+  "scripts": {
+    "test": "env -u ELECTRON_RUN_AS_NODE cypress run --spec e2e/TC07_ValidLogin.cy.js",
+    "open": "env -u ELECTRON_RUN_AS_NODE cypress open",
+    "run:headed": "env -u ELECTRON_RUN_AS_NODE cypress run --headed --spec e2e/TC07_ValidLogin.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
